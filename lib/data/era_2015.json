@@ -1,0 +1,43 @@
+{
+  "🦸 Superhero Era": [
+    {
+      "title": "Marvel vs DC",
+      "text": "Team Iron Man or Captain America. Cinema halls were loud.",
+      "link": "https://www.youtube.com/results?search_query=marvel+vs+dc+movies"
+    },
+    {
+      "title": "Avengers Endgame",
+      "text": "Three hours that felt like a goodbye to a generation.",
+      "link": "https://www.youtube.com/results?search_query=avengers+endgame+final+scene"
+    }
+  ],
+
+  "🎵 Music & Vibes": [
+    {
+      "title": "Despacito Everywhere",
+      "text": "You couldn’t escape it. And honestly, no one wanted to.",
+      "link": "https://www.youtube.com/results?search_query=despacito"
+    },
+    {
+      "title": "Alan Walker Phase",
+      "text": "Faded, Alone, Spectre — headphones, night walks, thoughts.",
+      "link": "https://www.youtube.com/results?search_query=alan+walker+faded"
+    }
+  ],
+
+  "🌴 Lifestyle": [
+    {
+      "title": "California Aesthetic",
+      "text": "Instagram filters, sunsets, and aesthetic playlists.",
+      "link": "https://www.youtube.com/results?search_query=california+vibes+playlist"
+    }
+  ],
+
+  "⚽ Football": [
+    {
+      "title": "Late Night UCL",
+      "text": "Screens glowing at midnight. Dreams bigger than sleep.",
+      "link": "https://www.youtube.com/results?search_query=champions+league+final+2018"
+    }
+  ]
+}

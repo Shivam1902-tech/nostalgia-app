@@ -1,0 +1,48 @@
+{
+  "📺 Cartoons & TV": [
+    {
+      "title": "Ben 10 After School",
+      "text": "Throwing the school bag aside and sitting close to the TV as Ben turned into Heatblast. Cartoon Network felt like home.",
+      "link": "https://www.youtube.com/results?search_query=ben+10+classic"
+    },
+    {
+      "title": "Cartoon Network Golden Era",
+      "text": "Dexter’s Laboratory, Powerpuff Girls, Courage the Cowardly Dog. Weird, funny, unforgettable.",
+      "link": "https://www.youtube.com/results?search_query=cartoon+network+old+shows"
+    }
+  ],
+
+  "🎮 Games & Tech": [
+    {
+      "title": "Road Rash Nights",
+      "text": "Winning races, punching rivals, crashing bikes — all on a bulky PC with loud speakers.",
+      "link": "https://www.youtube.com/results?search_query=road+rash+game"
+    },
+    {
+      "title": "Nokia Phones",
+      "text": "Snake game, torchlight tricks, and phones that survived everything.",
+      "link": "https://www.youtube.com/results?search_query=nokia+keypad+phones"
+    }
+  ],
+
+  "🎬 Movies": [
+    {
+      "title": "Cars by Pixar",
+      "text": "Lightning McQueen taught us that winning isn’t everything. Pure comfort movie.",
+      "link": "https://www.youtube.com/results?search_query=cars+pixar+movie"
+    },
+    {
+      "title": "Transformers Arrival",
+      "text": "Cars turning into robots. Theaters shaking. Childhood excitement unlocked.",
+      "link": "https://www.youtube.com/results?search_query=transformers+2007+movie"
+    }
+  ],
+
+  "🎵 Music": [
+    {
+      "title": "MP3 Player Days",
+      "text": "Downloading songs, renaming files, and listening with wired earphones.",
+      "link": "https://www.youtube.com/results?search_query=2000s+hits"
+    }
+  ]
+}

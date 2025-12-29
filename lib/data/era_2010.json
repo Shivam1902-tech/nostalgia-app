@@ -1,0 +1,43 @@
+{
+  "⚽ Football Prime": [
+    {
+      "title": "Messi vs Ronaldo",
+      "text": "Every Clasico felt personal. Arguments, debates, highlights on repeat.",
+      "link": "https://www.youtube.com/results?search_query=messi+vs+ronaldo+prime"
+    },
+    {
+      "title": "Champions League Nights",
+      "text": "Late nights, dim lights, and unforgettable goals.",
+      "link": "https://www.youtube.com/results?search_query=champions+league+2012+highlights"
+    }
+  ],
+
+  "🏫 School Life": [
+    {
+      "title": "School Trips",
+      "text": "Bus songs, window seats, snacks, and photos that still live in albums.",
+      "link": "https://www.youtube.com/results?search_query=school+trip+memories"
+    }
+  ],
+
+  "🎮 Games": [
+    {
+      "title": "GTA V Launch",
+      "text": "Waiting years, watching trailers, finally playing in Los Santos.",
+      "link": "https://www.youtube.com/results?search_query=gta+5+trailer"
+    },
+    {
+      "title": "Android Game Era",
+      "text": "Subway Surfers, Temple Run, Clash of Clans. Everyone played.",
+      "link": "https://www.youtube.com/results?search_query=old+android+games"
+    }
+  ],
+
+  "🎵 Music": [
+    {
+      "title": "One Direction Phase",
+      "text": "Posters, ringtones, and endless replay.",
+      "link": "https://www.youtube.com/results?search_query=one+direction+hits"
+    }
+  ]
+}
