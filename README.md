@@ -22,19 +22,19 @@ Nostalgia is a Flutter-based Android application designed to help users relive m
 
 
 
-!\[Screenshot 1](https://github.com/Shivam1902-tech/nostalgia-app/blob/main/screenshots/screen1.png)
+!\[Screenshot 1](https://github.com/Shivam1902-tech/nostalgia-app/blob/main/Screenshots/screen1.png)
 
 
 
-!\[Screenshot 2](https://github.com/Shivam1902-tech/nostalgia-app/blob/main/screenshots/screen2.png)
+!\[Screenshot 2](https://github.com/Shivam1902-tech/nostalgia-app/blob/main/Screenshots/screen2.png)
 
 
 
-!\[Screenshot 3](https://github.com/Shivam1902-tech/nostalgia-app/blob/main/screenshots/screen3.png)
+!\[Screenshot 3](https://github.com/Shivam1902-tech/nostalgia-app/blob/main/Screenshots/screen3.png)
 
 
 
-!\[Screenshot 4](https://github.com/Shivam1902-tech/nostalgia-app/blob/main/screenshots/screen4.png)
+!\[Screenshot 4](https://github.com/Shivam1902-tech/nostalgia-app/blob/main/Screenshots/screen4.png)
 
 
 
@@ -57,4 +57,5 @@ Nostalgia is a Flutter-based Android application designed to help users relive m
 \- Asset management and app branding
 
 \- Debugging build issues and generating APKs
+
 
