@@ -59,3 +59,13 @@ Nostalgia is a Flutter-based Android application designed to help users relive m
 \- Debugging build issues and generating APKs
 
 
+\## Installation
+
+\- Download the APK
+
+\- Enable "Install from unknown sources"
+
+\- Install and run the app
+
+
+
